@@ -1,10 +1,7 @@
-{
-
+`{
   "type": "block",
-
   "contains": []
-
-}
+}`
 
 type means the type of action.
 
@@ -18,26 +15,22 @@ type means the type of action.
 
 e.g.
 
-{
-
+`{
   "type": "allow",
-
   "contains": [
-
-    `"net.minecraft"
-
+    "net.minecraft"
   ]
-
-}
+}`
 
 only minecraft
 
-{
+
+`{
   "type": "block",
   "contains": [
     "com.Hileb"
   ]
-}
+}`
 
 no hileb mods...
 
