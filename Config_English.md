@@ -1,13 +1,16 @@
-`{
-  "type": "block",
-  "contains": []
-}`
+```json
+{ 
+    "type": "block", 
+    "contains": [],
+    "printTransformedClasses":true
+}
+```
 
 type means the type of action.
 
-"block" means don't redirect contains.
+`block` means don't redirect contains.
 
-"allow" means only redirect contains.
+`allow` means only redirect contains.
 
 
 
@@ -15,22 +18,26 @@ type means the type of action.
 
 e.g.
 
-`{
+```json
+{
   "type": "allow",
   "contains": [
     "net.minecraft"
   ]
-}`
+}
+```
 
 only minecraft
 
 
-`{
+```json
+{
   "type": "block",
   "contains": [
     "com.Hileb"
   ]
-}`
+}
+```
 
 no hileb mods...
 
