@@ -2,7 +2,9 @@
 { 
     "type": "block", 
     "contains": [],
-    "printTransformedClasses":true
+    "prefix": [],
+    "printTransformedClasses" :true,
+    "generateConfigWhenCrash" :true
 }
 ```
 
@@ -41,6 +43,10 @@ only minecraft
 
 no hileb mods...
 
+Similar to `prefix`, it represents the prefix of the operation
+
 the name may appears at crash_report.
 
 `printTransformedClasses` determines whether to print the classes of the operation for debugging. As pointed out by naqaden, AnAwesomGuy, and Hikari_Nova, turning this off can greatly improve the performance of the mod itself. (About 1.69/0.03 = 56.33 times)
+
+`generateConfigWhenCrash` Indicates whether to add possible `Enum`s to `prefix` when crashing.
